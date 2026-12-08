@@ -1,0 +1,9 @@
+# Biblioteki Pythona wymagane przez projekt.
+# Instalacja:  pip install -r requirements.txt
+
+numpy            # obliczenia numeryczne (wszystkie algorytmy)
+scipy            # funkcje specjalne (erfc/erfcinv), statystyka (KS, kurtoza)
+matplotlib       # wykresy eksperymentów
+pandas           # analiza logów lotu PX4 (Algorytm_1_GDSS/plot_px4.py)
+python-docx      # generowanie sprawozdań .docx (import: docx)
+pymavlink        # łącze MAVLink do PX4 (Algorytm_1_GDSS/px4_gdss_link.py)

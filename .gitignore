@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# środowiska wirtualne
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# narzędzia / build
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---- System operacyjny ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Edytory / IDE ----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- Pliki tymczasowe / logi ----
+*.tmp
+*.log
+_smoke.*
+
+# Uwaga: wyniki (*.png, *.csv, *.docx) są zachowane w repozytorium,
+# ponieważ stanowią materiał do sprawozdań. Jeśli chcesz je generować
+# na nowo i nie wersjonować, odkomentuj poniższe linie:
+# *.png
+# *.csv
+# *.docx
